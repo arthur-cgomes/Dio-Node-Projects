@@ -1,0 +1,24 @@
+{
+  "name": "dio-node-projects",
+  "version": "1.0.0",
+  "author": "",
+  "description": "",
+  "workspaces": [
+    "modules/*"
+  ],
+  "scripts": {
+    "start:champions": "npm run start:dev --workspace=modules/champions",
+    "start:formula1": "npm run start:dev --workspace=modules/formula-1",
+    "start:appflow": "npm run start:dev --workspace=modules/app-flow",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix"
+  },
+  "type": "module",
+  "keywords": [],
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.0.1",
+    "typescript-eslint": "^8.56.0"
+  }
+}
